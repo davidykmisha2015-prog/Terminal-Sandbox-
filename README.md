@@ -20,5 +20,38 @@ A lightweight, terminal-based 3D Raycasting engine with interactive object physi
 You can build and install the executable system-wide with a single command:
 
 ```bash
-
 curl -fsSL [https://raw.githubusercontent.com/YOUR_USERNAME/ascii-3d-physics-sandbox/main/install.sh](https://raw.githubusercontent.com/YOUR_USERNAME/ascii-3d-physics-sandbox/main/install.sh) | bash
+```
+
+## 🛠️ Manual Building
+Requirements
+
+  - g++ compiler (supporting C++11 or higher)
+  - ncurses development library (libncurses5-dev on Debian/Ubuntu, ncurses on macOS)
+
+## 📦 Build Instructions
+  - Clone the repository:
+```bash
+curl -fsSL [https://raw.githubusercontent.com/YOUR_USERNAME/ascii-3d-physics-sandbox/main/install.sh](https://raw.githubusercontent.com/YOUR_USERNAME/ascii-3d-physics-sandbox/main/install.sh) | bash
+```
+Once installed, simply launch the game from anywhere:
+```
+ascii-game
+```
+## 📂 Project Structure
+.
+├── src/
+│   ├── game/       # Entry point, main loop, and rendering pipeline
+│   ├── map/        # World grid layout and environment data
+│   └── Physics/    # Collision detection, movement, and impulses
+├── Makefile        # Build configuration
+├── install.sh      # Automated installation script
+└── README.md       # Project documentation
+
+## 📄 License
+
+- This project is licensed under the MIT License — see the LICENSE file for details.
+
+
+
+ 
