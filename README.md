@@ -20,7 +20,7 @@ A lightweight, terminal-based 3D Raycasting engine with interactive object physi
 You can build and install the executable system-wide with a single command:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/davidykmisha2015-prog/Terminal-Sandbox-3D/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/davidykmisha2015-prog/Terminal-Sandbox/main/install.sh | bash
 ```
 
 ## 🛠️ Manual Building
@@ -32,7 +32,7 @@ Requirements
 ## 📦 Build Instructions
   - Clone the repository:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/davidykmisha2015-prog/Terminal-Sandbox-3D/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/davidykmisha2015-prog/Terminal-Sandbox/main/install.sh | bash
 ```
 Once installed, simply launch the game from anywhere:
 ```
