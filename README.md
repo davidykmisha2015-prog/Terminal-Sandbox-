@@ -40,13 +40,13 @@ ascii-game
 ```
 ## 📂 Project Structure
 .
-├── src/
-│   ├── game/       # Entry point, main loop, and rendering pipeline
-│   ├── map/        # World grid layout and environment data
-│   └── Physics/    # Collision detection, movement, and impulses
-├── Makefile        # Build configuration
-├── install.sh      # Automated installation script
-└── README.md       # Project documentation
+- src/
+ - game/       # Entry point, main loop, and rendering pipeline
+- map/        # World grid layout and environment data
+ Physics/    # Collision detection, movement, and impulses
+- Makefile        # Build configuration
+- install.sh      # Automated installation script
+- README.md       # Project documentation
 
 ## 📄 License
 
